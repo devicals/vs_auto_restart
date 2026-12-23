@@ -1,0 +1,72 @@
+[
+  {
+    "Entry": "gml_GlobalScript_define_options",
+    "Type": 1,
+    "Find": "for (var i = 0; i < array_length(global.system_options); i++)",
+    "ExternalFile": "define_options_autorestart.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Step_0",
+    "Type": 1,
+    "Find": "TweenFire(self, EaseOutQuint, 0, 0, 0, 40, \"base_y\", base_y, 38 - (cursor_pos * 23));",
+    "ExternalFile": "options_step_skip.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Draw_0",
+    "Type": 1,
+    "Find": "draw_text_o(this_x + 98, this_y + 3, this_option.name);",
+    "ExternalFile": "options_draw_name.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Draw_0",
+    "Type": 1,
+    "Find": "draw_sprite(sp_newopt_cursors, 0, this_x + 23, this_y + 12);",
+    "ExternalFile": "options_draw_cursors.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_o_options2025_Draw_0",
+    "Type": 1,
+    "Find": "draw_text_o(this_x + 98, this_y + 13, value);",
+    "ExternalFile": "options_draw_value.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_cc_Step_1",
+    "Type": 1,
+    "Find": "timediff = 0;",
+    "ExternalFile": "cc_step1_autorestart.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_cc_Draw_0",
+    "Type": 1,
+    "Find": "draw_text(290, 1, string(round(sdisp_accscore)));",
+    "ExternalFile": "cc_draw0_topbar.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_cc_Draw_0",
+    "Type": 1,
+    "Find": "if (global.op_pacemaker && show_overlays)",
+    "ExternalFile": "cc_draw0_sideonly.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_cc_Draw_0",
+    "Type": 1,
+    "Find": "draw_text_o(5, 94, \"PACE\");",
+    "ExternalFile": "cc_draw0_maxscore.gml",
+    "OnMiss": "Error"
+  },
+  {
+    "Entry": "gml_Object_cc_Draw_0",
+    "Type": 1,
+    "Find": "draw_text_o(92, 85, pace_change_up ? \"UP!\" : \"DOWN!\");",
+    "ExternalFile": "cc_draw0_paceupdown.gml",
+    "OnMiss": "Error"
+  }
+]
