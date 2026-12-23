@@ -13,6 +13,8 @@ all features can be disabled in settings. it has its own tab!
 
 oh yeah the mod uses VSML btw
 
+---
+
 Vivid/Stasis Mod Loader:
 [https://github.com/vivid-stasis-revival/vsml](https://github.com/vivid-stasis-revival/vsml)
 
